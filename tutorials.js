@@ -254,7 +254,7 @@ window.TUTORIALS = [
  },
  {
   "id": "15-more",
-  "seconds": 150,
+  "seconds": 162,
   "students": false,
   "phone": true,
   "title": {
@@ -362,7 +362,7 @@ window.TUTORIALS = [
  },
  {
   "id": "21-remote",
-  "seconds": 87,
+  "seconds": 138,
   "students": false,
   "phone": false,
   "title": {
@@ -372,7 +372,7 @@ window.TUTORIALS = [
    "tr": "MI WAY Remote"
   },
   "sub": {
-   "en": "Your Android phone runs the class while you walk around",
+   "en": "Your Android phone runs the class and the projector while you walk around",
    "fr": "Votre téléphone Android dirige la classe pendant que vous circulez",
    "ar": "هاتفك الأندرويد يدير القسم وأنت تتجول بين التلاميذ",
    "tr": "Siz sınıfta dolaşırken Android telefonunuz dersi yönetir"
@@ -394,6 +394,24 @@ window.TUTORIALS = [
    "fr": "Taboo, Find someone who, Opinion swap, Story chain and more: students talk, in pairs, groups and teams",
    "ar": "Taboo, Find someone who, Opinion swap, Story chain and more: students talk, in pairs, groups and teams",
    "tr": "Taboo, Find someone who, Opinion swap, Story chain and more: students talk, in pairs, groups and teams"
+  }
+ },
+ {
+  "id": "23-stay",
+  "seconds": 82,
+  "students": false,
+  "phone": true,
+  "title": {
+   "en": "Students stay in MI WAY",
+   "fr": "Students stay in MI WAY",
+   "ar": "Students stay in MI WAY",
+   "tr": "Students stay in MI WAY"
+  },
+  "sub": {
+   "en": "Pin and full screen, the Away now bar, and Let back in",
+   "fr": "Pin and full screen, the Away now bar, and Let back in",
+   "ar": "Pin and full screen, the Away now bar, and Let back in",
+   "tr": "Pin and full screen, the Away now bar, and Let back in"
   }
  }
 ];

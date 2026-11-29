@@ -1,37 +1,52 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.948 line:82%
+00:00:00.000 --> 00:00:05.511 line:82%
 Chapitre 21. MI WAY Remote : gérez votre classe depuis votre propre téléphone.
 
-00:00:06.372 --> 00:00:15.249 line:82%
+00:00:06.929 --> 00:00:15.949 line:82%
 MI WAY Remote est une petite application Android pour votre propre téléphone. Vous circulez dans la classe, et l'ordinateur et le projecteur suivent votre téléphone.
 
-00:00:15.702 --> 00:00:18.849 line:82%
+00:00:16.413 --> 00:00:19.650 line:82%
 Sur l'écran du test, appuyez sur « Phone remote ».
 
-00:00:19.305 --> 00:00:27.609 line:82%
+00:00:20.105 --> 00:00:28.450 line:82%
 Scannez ce QR code avec votre téléphone, et touchez « Download the app ». Elle vient de votre ordinateur : pas de Play Store, et pas d'internet.
 
-00:00:28.073 --> 00:00:36.609 line:82%
-Ouvrez l'application, et tapez le code PIN de l'ordinateur. Une seule fois : la prochaine fois, l'application trouve votre ordinateur toute seule.
+00:00:28.908 --> 00:00:39.812 line:82%
+Ouvrez l'appli et tapez le code PIN de l'ordinateur. Une seule fois : la prochaine fois, l'appli trouve votre ordinateur toute seule. Un problème ? Touchez « Réparer l'appairage ».
 
-00:00:37.075 --> 00:00:41.189 line:82%
-L'onglet Quiz gère le test. Lancez la première question.
+00:00:40.267 --> 00:00:46.574 line:82%
+L'appli a cinq onglets en bas. Live lance le test. Lancez la première question.
 
-00:00:41.643 --> 00:00:47.289 line:82%
+00:00:47.041 --> 00:00:52.791 line:82%
 Vous voyez qui n'a pas encore répondu, et la bonne réponse. Vous seul la voyez, sur votre téléphone.
 
-00:00:47.744 --> 00:00:54.590 line:82%
+00:00:53.249 --> 00:01:00.170 line:82%
 « Reveal answer », « Leaderboard », « Next question » et « Talk and answer again » sont aussi sur le téléphone.
 
-00:00:55.046 --> 00:01:03.270 line:82%
-L'onglet Attendance : touchez présent, absent ou en retard pour chaque élève. Puis « Everyone else is present » marque les autres.
+00:01:00.637 --> 00:01:08.578 line:82%
+L'onglet Projecteur : mettez l'écran en noir, affichez un grand message ou lancez un minuteur. La classe le voit sur le projecteur.
 
-00:01:03.727 --> 00:01:09.470 line:82%
-L'onglet Points : touchez un élève, puis une raison, pour donner un pouce levé ou un pouce baissé.
+00:01:11.020 --> 00:01:19.970 line:82%
+Il y a aussi un mesureur de bruit, le QR code pour rejoindre, et un pointeur : bougez le doigt sur le téléphone, et un point bouge sur le projecteur.
 
-00:01:09.938 --> 00:01:17.111 line:82%
-L'onglet Pick choisit un élève au hasard. Le nom s'affiche aussi sur le projecteur. Une bonne réponse ? Donnez un point.
+00:01:20.423 --> 00:01:28.970 line:82%
+L'onglet Caméra : tenez votre téléphone au-dessus d'un cahier, et la classe le voit en direct. Appuyez sur « Photo » pour la garder dans le dossier de l'élève.
 
-00:01:17.572 --> 00:01:23.471 line:82%
+00:01:29.427 --> 00:01:35.470 line:82%
+L'onglet Classe : les présences, les points, choisir un élève, les résultats, et une fiche pour chaque élève.
+
+00:01:35.942 --> 00:01:41.755 line:82%
+Présences : touchez absent ou en retard. Puis « Tous les autres sont présents » marque les autres.
+
+00:01:42.470 --> 00:01:47.790 line:82%
+Points : touchez un élève, puis une raison, pour donner un pouce en haut ou un pouce en bas.
+
+00:01:48.255 --> 00:01:54.831 line:82%
+Tirage : un élève au hasard. Le nom apparaît aussi sur le projecteur. Une bonne réponse ? Donnez un point.
+
+00:01:57.610 --> 00:02:08.250 line:82%
+Plus : dans l'appli, les boutons de volume peuvent servir de télécommande. Volume + appuie sur le bouton principal, comme « Question suivante ». Le téléphone vibre aussi quand tout le monde a répondu.
+
+00:02:08.710 --> 00:02:14.748 line:82%
 iPhone ? Ouvrez la télécommande dans Safari, avec le même QR code et le même PIN.
