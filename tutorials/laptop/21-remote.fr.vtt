@@ -1,52 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.511 line:82%
+00:00:00.000 --> 00:00:05.002 line:82%
 Chapitre 21. MI WAY Remote : gérez votre classe depuis votre propre téléphone.
 
-00:00:06.929 --> 00:00:15.949 line:82%
+00:00:06.418 --> 00:00:15.342 line:82%
 MI WAY Remote est une petite application Android pour votre propre téléphone. Vous circulez dans la classe, et l'ordinateur et le projecteur suivent votre téléphone.
 
-00:00:16.413 --> 00:00:19.650 line:82%
+00:00:15.803 --> 00:00:19.001 line:82%
 Sur l'écran du test, appuyez sur « Phone remote ».
 
-00:00:20.105 --> 00:00:28.450 line:82%
+00:00:19.462 --> 00:00:27.781 line:82%
 Scannez ce QR code avec votre téléphone, et touchez « Download the app ». Elle vient de votre ordinateur : pas de Play Store, et pas d'internet.
 
-00:00:28.908 --> 00:00:39.812 line:82%
+00:00:28.235 --> 00:00:39.060 line:82%
 Ouvrez l'appli et tapez le code PIN de l'ordinateur. Une seule fois : la prochaine fois, l'appli trouve votre ordinateur toute seule. Un problème ? Touchez « Réparer l'appairage ».
 
-00:00:40.267 --> 00:00:46.574 line:82%
+00:00:39.517 --> 00:00:45.780 line:82%
 L'appli a cinq onglets en bas. Live lance le test. Lancez la première question.
 
-00:00:47.041 --> 00:00:52.791 line:82%
+00:00:46.244 --> 00:00:51.926 line:82%
 Vous voyez qui n'a pas encore répondu, et la bonne réponse. Vous seul la voyez, sur votre téléphone.
 
-00:00:53.249 --> 00:01:00.170 line:82%
+00:00:52.377 --> 00:00:59.241 line:82%
 « Reveal answer », « Leaderboard », « Next question » et « Talk and answer again » sont aussi sur le téléphone.
 
-00:01:00.637 --> 00:01:08.578 line:82%
+00:00:59.705 --> 00:01:07.563 line:82%
 L'onglet Projecteur : mettez l'écran en noir, affichez un grand message ou lancez un minuteur. La classe le voit sur le projecteur.
 
-00:01:11.020 --> 00:01:19.970 line:82%
+00:01:10.031 --> 00:01:18.922 line:82%
 Il y a aussi un mesureur de bruit, le QR code pour rejoindre, et un pointeur : bougez le doigt sur le téléphone, et un point bouge sur le projecteur.
 
-00:01:20.423 --> 00:01:28.970 line:82%
+00:01:19.381 --> 00:01:27.861 line:82%
 L'onglet Caméra : tenez votre téléphone au-dessus d'un cahier, et la classe le voit en direct. Appuyez sur « Photo » pour la garder dans le dossier de l'élève.
 
-00:01:29.427 --> 00:01:35.470 line:82%
+00:01:28.317 --> 00:01:34.262 line:82%
 L'onglet Classe : les présences, les points, choisir un élève, les résultats, et une fiche pour chaque élève.
 
-00:01:35.942 --> 00:01:41.755 line:82%
+00:01:34.717 --> 00:01:40.462 line:82%
 Présences : touchez absent ou en retard. Puis « Tous les autres sont présents » marque les autres.
 
-00:01:42.470 --> 00:01:47.790 line:82%
+00:01:41.229 --> 00:01:46.461 line:82%
 Points : touchez un élève, puis une raison, pour donner un pouce en haut ou un pouce en bas.
 
-00:01:48.255 --> 00:01:54.831 line:82%
+00:01:46.917 --> 00:01:53.440 line:82%
 Tirage : un élève au hasard. Le nom apparaît aussi sur le projecteur. Une bonne réponse ? Donnez un point.
 
-00:01:57.610 --> 00:02:08.250 line:82%
+00:01:56.241 --> 00:02:03.581 line:82%
+Trop de bruit ? Revenez à l'onglet Projecteur, affichez le mesureur de bruit, et activez « Retirer -1 si trop fort ».
+
+00:02:04.040 --> 00:02:15.021 line:82%
+Si la classe reste au-dessus de la ligne pendant 3 secondes, chaque élève présent perd 1 point bonus. Le projecteur fait d'abord un compte à rebours. Calme à temps ? Aucun point perdu.
+
+00:02:15.489 --> 00:02:26.062 line:82%
+Le téléphone de chaque élève affiche un grand -1 rouge, avec une vibration. La classe peut perdre 3 points par jour au maximum. Une erreur ? Touchez « Annuler » dans les 30 secondes.
+
+00:02:26.523 --> 00:02:37.100 line:82%
 Plus : dans l'appli, les boutons de volume peuvent servir de télécommande. Volume + appuie sur le bouton principal, comme « Question suivante ». Le téléphone vibre aussi quand tout le monde a répondu.
 
-00:02:08.710 --> 00:02:14.748 line:82%
+00:02:37.568 --> 00:02:43.502 line:82%
 iPhone ? Ouvrez la télécommande dans Safari, avec le même QR code et le même PIN.

@@ -1,52 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.511 line:82%
+00:00:00.000 --> 00:00:05.002 line:82%
 Chapter 21. MI WAY Remote: run your class from your own phone.
 
-00:00:06.929 --> 00:00:15.949 line:82%
+00:00:06.418 --> 00:00:15.342 line:82%
 MI WAY Remote is a small Android app for your own phone. You walk around the class, and the laptop and the projector follow your phone.
 
-00:00:16.413 --> 00:00:19.650 line:82%
+00:00:15.803 --> 00:00:19.001 line:82%
 On the live screen, press "Phone remote".
 
-00:00:20.105 --> 00:00:28.450 line:82%
+00:00:19.462 --> 00:00:27.781 line:82%
 Scan this QR code with your phone, and tap "Download the app". It comes from your laptop: no Play Store, and no internet.
 
-00:00:28.908 --> 00:00:39.812 line:82%
+00:00:28.235 --> 00:00:39.060 line:82%
 Open the app, and type the PIN from the laptop. You do it only once: next time, the app finds your laptop by itself. A problem? Tap "Fix pairing".
 
-00:00:40.267 --> 00:00:46.574 line:82%
+00:00:39.517 --> 00:00:45.780 line:82%
 The app has five tabs at the bottom. Live runs the test. Start the first question.
 
-00:00:47.041 --> 00:00:52.791 line:82%
+00:00:46.244 --> 00:00:51.926 line:82%
 You see who has not answered yet, and the right answer. Only you see it, on your phone.
 
-00:00:53.249 --> 00:01:00.170 line:82%
+00:00:52.377 --> 00:00:59.241 line:82%
 "Reveal answer", "Leaderboard", "Next question", and "Talk and answer again" are on the phone too.
 
-00:01:00.637 --> 00:01:08.578 line:82%
+00:00:59.705 --> 00:01:07.563 line:82%
 The Projector tab: make the screen black, show a big message, or start a timer. The class sees it on the projector.
 
-00:01:11.020 --> 00:01:19.970 line:82%
+00:01:10.031 --> 00:01:18.922 line:82%
 There is also a noise meter, the join QR code, and a pointer: move your finger on the phone, and a dot moves on the projector.
 
-00:01:20.423 --> 00:01:28.970 line:82%
+00:01:19.381 --> 00:01:27.861 line:82%
 The Camera tab: hold your phone over a notebook, and the class sees it live. Press "Photo" to keep it on the student's record.
 
-00:01:29.427 --> 00:01:35.470 line:82%
+00:01:28.317 --> 00:01:34.262 line:82%
 The Class tab: attendance, points, pick a student, results, and a card for each student.
 
-00:01:35.942 --> 00:01:41.755 line:82%
+00:01:34.717 --> 00:01:40.462 line:82%
 Attendance: tap absent or late. Then "Everyone else is present" marks the others.
 
-00:01:42.470 --> 00:01:47.790 line:82%
+00:01:41.229 --> 00:01:46.461 line:82%
 Points: tap a student, then a reason, to give a thumbs up or a thumbs down.
 
-00:01:48.255 --> 00:01:54.831 line:82%
+00:01:46.917 --> 00:01:53.440 line:82%
 Pick: a student at random. The name shows on the projector too. A good answer? Give a point.
 
-00:01:57.610 --> 00:02:08.250 line:82%
+00:01:56.241 --> 00:02:03.581 line:82%
+Too noisy? Back on the Projector tab, show the noise meter, and switch on "Take minus one when too loud".
+
+00:02:04.040 --> 00:02:15.021 line:82%
+If the class stays over the line for 3 seconds, everyone present loses 1 bonus point. The projector counts down first. Quiet in time? No point lost.
+
+00:02:15.489 --> 00:02:26.062 line:82%
+Every student's phone shows a big red minus one, with a buzz. The class can lose 3 points a day at most. A mistake? Tap "Undo" within 30 seconds.
+
+00:02:26.523 --> 00:02:37.100 line:82%
 More: in the app, the volume buttons can be a clicker. Volume up presses the main button, like "Next question". The phone also buzzes when everyone has answered.
 
-00:02:08.710 --> 00:02:14.748 line:82%
+00:02:37.568 --> 00:02:43.502 line:82%
 iPhone? Open the remote in Safari, with the same QR code and PIN.

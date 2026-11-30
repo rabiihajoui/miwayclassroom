@@ -1,52 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.511 line:82%
+00:00:00.000 --> 00:00:05.002 line:82%
 Bölüm 21. MI WAY Remote: sınıfınızı kendi telefonunuzdan yönetin.
 
-00:00:06.929 --> 00:00:15.949 line:82%
+00:00:06.418 --> 00:00:15.342 line:82%
 MI WAY Remote kendi telefonunuz için küçük bir Android uygulamasıdır. Sınıfta dolaşırsınız; dizüstü bilgisayar ve projektör telefonunuzu izler.
 
-00:00:16.413 --> 00:00:19.650 line:82%
+00:00:15.803 --> 00:00:19.001 line:82%
 Canlı ekranda "Phone remote"a basın.
 
-00:00:20.105 --> 00:00:28.450 line:82%
+00:00:19.462 --> 00:00:27.781 line:82%
 Bu QR kodunu telefonunuzla tarayın ve "Download the app"e dokunun. Uygulama dizüstü bilgisayarınızdan gelir: Play Store yok, internet yok.
 
-00:00:28.908 --> 00:00:39.812 line:82%
+00:00:28.235 --> 00:00:39.060 line:82%
 Uygulamayı açın ve dizüstü bilgisayardaki PIN kodunu yazın. Bunu yalnızca bir kez yaparsınız: bir dahaki sefere uygulama bilgisayarınızı kendisi bulur. Sorun mu var? "Eşleştirmeyi düzelt"e dokunun.
 
-00:00:40.267 --> 00:00:46.574 line:82%
+00:00:39.517 --> 00:00:45.780 line:82%
 Uygulamanın altında beş sekme var. Live testi yürütür. İlk soruyu başlatın.
 
-00:00:47.041 --> 00:00:52.791 line:82%
+00:00:46.244 --> 00:00:51.926 line:82%
 Kimin henüz cevaplamadığını ve doğru cevabı görürsünüz. Onu sadece siz, telefonunuzda görürsünüz.
 
-00:00:53.249 --> 00:01:00.170 line:82%
+00:00:52.377 --> 00:00:59.241 line:82%
 "Reveal answer", "Leaderboard", "Next question" ve "Talk & answer again" telefonda da var.
 
-00:01:00.637 --> 00:01:08.578 line:82%
+00:00:59.705 --> 00:01:07.563 line:82%
 Projector sekmesi: ekranı karartın, büyük bir mesaj gösterin ya da bir zamanlayıcı başlatın. Sınıf bunu projeksiyonda görür.
 
-00:01:11.020 --> 00:01:19.970 line:82%
+00:01:10.031 --> 00:01:18.922 line:82%
 Ayrıca bir gürültü ölçer, katılma QR kodu ve bir işaretçi var: Parmağınızı telefonda gezdirin, projeksiyonda bir nokta hareket eder.
 
-00:01:20.423 --> 00:01:28.970 line:82%
+00:01:19.381 --> 00:01:27.861 line:82%
 Camera sekmesi: Telefonunuzu bir defterin üzerinde tutun, sınıf onu canlı görür. Öğrencinin kaydında saklamak için "Photo"ya basın.
 
-00:01:29.427 --> 00:01:35.470 line:82%
+00:01:28.317 --> 00:01:34.262 line:82%
 Class sekmesi: yoklama, puanlar, öğrenci seçme, sonuçlar ve her öğrenci için bir kart.
 
-00:01:35.942 --> 00:01:41.755 line:82%
+00:01:34.717 --> 00:01:40.462 line:82%
 Yoklama: Yok ya da geç seçeneğine dokunun. Sonra "Everyone else is present" diğerlerini işaretler.
 
-00:01:42.470 --> 00:01:47.790 line:82%
+00:01:41.229 --> 00:01:46.461 line:82%
 Puanlar: Bir öğrenciye, sonra bir nedene dokunarak başparmak yukarı ya da aşağı verin.
 
-00:01:48.255 --> 00:01:54.831 line:82%
+00:01:46.917 --> 00:01:53.440 line:82%
 Pick: rastgele bir öğrenci. İsim projeksiyonda da görünür. İyi bir cevap mı? Bir puan verin.
 
-00:01:57.610 --> 00:02:08.250 line:82%
+00:01:56.241 --> 00:02:03.581 line:82%
+Çok mu gürültü? Projeksiyon sekmesine dönün, gürültü ölçeri gösterin ve “Çok gürültüde -1 al” anahtarını açın.
+
+00:02:04.040 --> 00:02:15.021 line:82%
+Sınıf 3 saniye çizginin üstünde kalırsa, gelen her öğrenci 1 bonus puan kaybeder. Projeksiyon önce geri sayar. Zamanında sustular mı? Puan gitmez.
+
+00:02:15.489 --> 00:02:26.062 line:82%
+Her öğrencinin telefonunda titreşimle büyük kırmızı bir -1 çıkar. Sınıf günde en fazla 3 puan kaybedebilir. Hata mı? 30 saniye içinde “Geri al”a dokunun.
+
+00:02:26.523 --> 00:02:37.100 line:82%
 More: Uygulamada ses düğmeleri kumanda olabilir. Ses açma ana düğmeye basar, örneğin "Next question". Herkes cevap verdiğinde telefon titrer.
 
-00:02:08.710 --> 00:02:14.748 line:82%
+00:02:37.568 --> 00:02:43.502 line:82%
 iPhone mu? Kumandayı Safari'de aynı QR kodu ve PIN ile açın.

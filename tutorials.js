@@ -362,7 +362,7 @@ window.TUTORIALS = [
  },
  {
   "id": "21-remote",
-  "seconds": 138,
+  "seconds": 167,
   "students": false,
   "phone": false,
   "title": {
